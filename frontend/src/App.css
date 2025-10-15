@@ -1,0 +1,150 @@
+#app {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+    padding: 16px 20px 24px;
+    box-sizing: border-box;
+}
+
+#logo {
+    display: block;
+    width: 240px;
+    height: auto;
+    margin: 0 auto 8px auto;
+}
+
+.toolbar {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.file-uploader {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.input {
+    border: none;
+    border-radius: 4px;
+    outline: none;
+    height: 32px;
+    line-height: 32px;
+    padding: 0 10px;
+    background-color: rgba(240, 240, 240, 1);
+    color: #222;
+}
+
+.input.small {
+    width: 90px;
+    text-align: right;
+}
+
+.input:hover,
+.input:focus {
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.btn {
+    height: 32px;
+    line-height: 32px;
+    border-radius: 4px;
+    border: none;
+    padding: 0 12px;
+    cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+    background-image: linear-gradient(to top, #cfd9df 0%, #e2ebf0 100%);
+    color: #333333;
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    user-select: none;
+}
+
+.max-results {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.stats {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    opacity: 0.85;
+}
+
+.results {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    padding: 8px;
+}
+
+.results ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.result-row {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 8px;
+    padding: 8px 6px;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+}
+
+.result-row .meta {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #cbd5e1;
+}
+
+.result-row .meta .file {
+    font-weight: 700;
+}
+
+.result-row .meta .line {
+    color: #94a3b8;
+}
+
+.result-row .text {
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.placeholder {
+    opacity: 0.7;
+    padding: 12px;
+}
+
+mark {
+    background: #fde047;
+    color: #222;
+    padding: 0 2px;
+    border-radius: 2px;
+}
